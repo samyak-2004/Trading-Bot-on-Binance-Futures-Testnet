@@ -1,0 +1,10 @@
+# Core dependencies
+python-binance>=1.0.19
+python-dotenv>=1.0.1
+
+# CLI framework & UX
+typer[all]>=0.12.0
+rich>=13.7.0
+
+# Type checking (dev)
+mypy>=1.10.0
