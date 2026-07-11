@@ -1,11 +1,11 @@
-# 🤖 Binance Futures Testnet Trading Bot CLI
+# Binance Futures Testnet Trading Bot CLI
 
 A **production-grade**, fully-typed CLI trading bot for the [Binance Futures Testnet](https://testnet.binancefuture.com) (USDT-M).  
 Built with **Python 3.10+**, **Typer**, and **Rich** for a beautiful command-line experience.
 
 ---
 
-## 📐 Architecture
+## Architecture
 
 ```
 trading_bot/
@@ -33,7 +33,7 @@ trading_bot/
 
 ---
 
-## ⚙️ Setup
+## Setup
 
 ### Prerequisites
 
@@ -77,11 +77,11 @@ BINANCE_TESTNET_API_KEY=your_testnet_api_key_here
 BINANCE_TESTNET_API_SECRET=your_testnet_api_secret_here
 ```
 
-> **⚠️ Important:** Never commit `.env` to version control. Add it to `.gitignore`.
+> **Important:** Never commit `.env` to version control. Add it to `.gitignore`.
 
 ---
 
-## 🚀 Usage
+## Usage
 
 ### Health Check — `ping`
 
@@ -152,13 +152,13 @@ python cli.py order --help
 
 ---
 
-## 📋 CLI Output Examples
+## CLI Output Examples
 
 ### Order Request Summary (pre-flight)
 
 ```
 ┌──────────────────────────────────┐
-│      📋 Order Request Summary    │
+│      Order Request Summary       │
 ├────────────────┬─────────────────┤
 │ Parameter      │ Value           │
 ├────────────────┼─────────────────┤
@@ -174,7 +174,7 @@ python cli.py order --help
 
 ```
 ┌──────────────────────────────────────┐
-│    ✅ Order Executed Successfully    │
+│    Order Executed Successfully       │
 ├──────────────────┬───────────────────┤
 │ Field            │ Value             │
 ├──────────────────┼───────────────────┤
@@ -192,7 +192,7 @@ python cli.py order --help
 
 ```
 ╔══════════════════════════════════════╗
-║      ❌ Validation Error             ║
+║      Validation Error                ║
 ║                                      ║
 ║  Invalid side 'HOLD'. Must be one    ║
 ║  of: BUY, SELL.                      ║
@@ -221,7 +221,7 @@ Example log entry:
 
 ---
 
-## 🛡️ Error Handling Strategy
+## Error Handling Strategy
 
 | Layer | Error Type | Handling |
 |---|---|---|
@@ -232,7 +232,7 @@ Example log entry:
 
 ---
 
-## 🏗️ Assumptions & Trade-offs
+## Assumptions & Trade-offs
 
 1. **Testnet only** — The bot is hard-coded to target `https://testnet.binancefuture.com`. There is no production mode toggle to prevent accidental real-money trades.
 
@@ -252,7 +252,7 @@ Example log entry:
 
 ---
 
-## 🧪 Testing (Recommended Extensions)
+## Testing (Recommended Extensions)
 
 While tests are not included in this assessment deliverable, the architecture is designed for testability:
 
@@ -287,6 +287,6 @@ def test_place_market_order(mock_wrapper):
 
 ---
 
-## 📜 License
+## License
 
 This project is provided as a coding assessment submission. All rights reserved.
